@@ -242,32 +242,6 @@
   .tutor { --note: var(--lilac);  --note-ink: var(--lilac-ink);  --tilt: -0.4deg; }
   @media (prefers-reduced-motion: reduce) { .path, .path .title .arrow { transition: none; } }
 
-  /* ---------- about + currently ---------- */
-  .about p { margin: 0; }
-  .about p + p { margin-top: 12px; }
-  .currently {
-    position: relative;
-    margin: 26px 8px 0;
-    padding: 18px 18px 14px;
-    background: var(--butter);
-    border-radius: 4px;
-    box-shadow: var(--shadow);
-    transform: rotate(-1.2deg);
-    font-family: var(--hand);
-    font-size: 25px;
-    line-height: 1.15;
-  }
-  .currently::before { /* washi tape */
-    content: "";
-    position: absolute;
-    top: -11px; left: 50%;
-    width: 86px; height: 22px;
-    transform: translateX(-50%) rotate(2deg);
-    background: color-mix(in srgb, var(--lilac) 85%, transparent);
-    border: 1px solid var(--edge);
-  }
-  .currently b { color: var(--butter-ink); font-weight: 700; }
-
   /* ---------- contact ---------- */
   .contact > p { margin: 0 0 12px; color: var(--muted); }
   .mail {
@@ -372,16 +346,6 @@
         </a>
       </li>
     </ul>
-  </section>
-
-  <!-- about -->
-  <section class="about" aria-labelledby="about">
-    <h2 id="about">about me
-      <svg class="scribble" viewBox="0 0 92 10" aria-hidden="true"><path d="M2 5 C 18 8, 36 2, 54 6 S 80 4, 90 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-    </h2>
-    <p>i started physics in the sixth grade, so it has been 10 years already. now i am doing my master's at the university of vienna and focusing on theoretical physics</p>
-    <p>i like physics because it literally explains things around us, and i really enjoy explaining it to other people</p>
-    <p class="currently"><b>currently:</b> doing my master's</p>
   </section>
 
   <!-- contact -->
